@@ -43,3 +43,6 @@ next-env.d.ts
 
 # Google App Engine generated folder
 appengine-generated/
+
+# local download archives
+*.zip
